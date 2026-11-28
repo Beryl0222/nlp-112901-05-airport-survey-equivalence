@@ -1,0 +1,145 @@
+{
+  "format": 1,
+  "records": [
+    {
+      "id": "r01",
+      "kind": "questionnaire",
+      "namespace": "zh-v1",
+      "received_order": 1,
+      "title": "中文落地问卷",
+      "text": "Q1 你已经通过安检了吗？是转Q2，否转Q3。Q2 安检后是否找不到转机指示？很难找、略难找、能找到。Q3 曾到过本机场吗？",
+      "references": []
+    },
+    {
+      "id": "r02",
+      "kind": "questionnaire",
+      "namespace": "en-v1",
+      "received_order": 2,
+      "title": "旧英文落地问卷",
+      "text": "Q1 Have you passed the security check? Yes to Q2. No to Q3. Q2 Could you find signs to security? Difficult, easy. Q3 Have you used this airport before?",
+      "references": [
+        "r01"
+      ]
+    },
+    {
+      "id": "r03",
+      "kind": "questionnaire",
+      "namespace": "en-v2",
+      "received_order": 3,
+      "title": "改版英文落地问卷",
+      "text": "Q1 Did you already clear security? Yes to Q2a and Q2b. No to Q3. Q2a Could you find transfer signs after security? Yes, No. Q2b If you found the signs, how hard was it? A little hard or straightforward. Q3 Have you used this airport before?",
+      "references": [
+        "r02"
+      ]
+    },
+    {
+      "id": "r04",
+      "kind": "questionnaire",
+      "namespace": "zh-v2",
+      "received_order": 4,
+      "title": "中文后续问卷",
+      "text": "Q1是否通过安检？是转Q2，否转Q3。Q2安检后找不到转机指示吗？完全找不到、找到了但难找、容易找。Q3是第一次到本机场还是来过？",
+      "references": [
+        "r01"
+      ]
+    },
+    {
+      "id": "r05",
+      "kind": "scale",
+      "namespace": "survey",
+      "received_order": 5,
+      "title": "词义审定",
+      "text": "转机指示与安检指示不同。旧中文“很难找”可以包括找到了，不能直接对应“完全找不到”。“略难找”确认已经找到。",
+      "references": [
+        "r01",
+        "r02",
+        "r03",
+        "r04"
+      ]
+    },
+    {
+      "id": "r06",
+      "kind": "response",
+      "namespace": "zh-v1",
+      "received_order": 6,
+      "title": "已答甲",
+      "text": "Q1 是，Q2 略难找。申请切到 en-v2，暂未提交。",
+      "references": [
+        "r01",
+        "r03"
+      ]
+    },
+    {
+      "id": "r07",
+      "kind": "response",
+      "namespace": "zh-v1",
+      "received_order": 7,
+      "title": "已答乙",
+      "text": "Q1 是，Q2 很难找。已经提交。",
+      "references": [
+        "r01"
+      ]
+    },
+    {
+      "id": "r08",
+      "kind": "response",
+      "namespace": "en-v1",
+      "received_order": 8,
+      "title": "已答丙",
+      "text": "Q1 Yes，Q2 Difficult。申请续到 en-v2。",
+      "references": [
+        "r02",
+        "r03"
+      ]
+    },
+    {
+      "id": "r09",
+      "kind": "response",
+      "namespace": "en-v1",
+      "received_order": 9,
+      "title": "已答丁",
+      "text": "Q1 No，Q3 No。希望换到中文新版。",
+      "references": [
+        "r02",
+        "r04"
+      ]
+    },
+    {
+      "id": "r10",
+      "kind": "response",
+      "namespace": "en-v2",
+      "received_order": 10,
+      "title": "已答戊",
+      "text": "Q1 Yes，Q2a No。Q2b 曾录入为 A little hard，但未按问卷显示该题。",
+      "references": [
+        "r03"
+      ]
+    },
+    {
+      "id": "r11",
+      "kind": "report",
+      "namespace": "survey",
+      "received_order": 11,
+      "title": "已发的调查摘要 R1",
+      "text": "把旧中英 Q2 回答合并报为转机指示易找率，Q3 有另外分项。",
+      "references": [
+        "r01",
+        "r02",
+        "r07",
+        "r08"
+      ]
+    },
+    {
+      "id": "r12",
+      "kind": "confirmation",
+      "namespace": "zh-v2",
+      "received_order": 12,
+      "title": "旅客乙的补答",
+      "text": "这次的情况是安检后一直没有找到转机指示。",
+      "references": [
+        "r04",
+        "r07"
+      ]
+    }
+  ]
+}
